@@ -4,6 +4,7 @@
            needs its own glyph — tag "v2" marks the C rewrite (SeSAMe2,
            KnowYourCG v2) with a "2" badge, anything else draws the GitHub
            mark),
+           server (hosted web app),
            conda (anaconda.org), cran, bioc (Bioconductor),
            mark (two-tone wordmark HTML; the <span> half renders in the
            accent colour, mirroring .s-brand__name "Zhou<span>Lab</span>").
@@ -63,6 +64,7 @@ const SOFTWARE = [
     desc: "Functional analysis and set enrichment of DNA methylation at CpG resolution, from one C binary and one verified knowledgebase store.",
     link: "https://zhou-lab.github.io/kycg/",
     github: { "v2": "https://github.com/zhou-lab/kycg" },
+    server: "https://zhouserver.research.chop.edu/knowyourcg/",
     conda: "https://anaconda.org/zhou-lab/kycg",
     bioc: "https://bioconductor.org/packages/knowYourCG"
   },

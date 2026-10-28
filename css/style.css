@@ -262,12 +262,8 @@ h1,h2,h3,h4 { font-family: var(--font-head); color: var(--ink); line-height: 1.1
 /* ============================================================
    Software
    ============================================================ */
-/* one row, horizontal scroll — same pattern as .gallery-row */
-.sw-row { display: flex; gap: .4rem; overflow-x: auto; padding-bottom: .45rem; }
-.sw-row::-webkit-scrollbar { height: 8px; }
-.sw-row::-webkit-scrollbar-track { background: transparent; }
-.sw-row::-webkit-scrollbar-thumb { background: var(--line); border-radius: 8px; }
-.sw-row::-webkit-scrollbar-thumb:hover { background: #c8d0dc; }
+/* chips wrap onto as many rows as the panel width needs — no horizontal scroll */
+.sw-row { display: flex; flex-wrap: wrap; gap: .4rem; padding-bottom: .45rem; }
 
 /* wordmark chips, sized to their text — same two-tone idea as .s-brand__name.
    Renders as <a> to the tool's docs page (see swHome), so it also has to reset
