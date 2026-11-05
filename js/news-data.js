@@ -8,6 +8,12 @@
    ============================================================ */
 const NEWS = [
   {
+    date: "2026-11-09",
+    tag: "Lab",
+    title: "Welcome to Yao (Leo) Lei, who joined the lab as a postdoctoral fellow from The University of Hong Kong.",
+    link: ""
+  },
+  {
     date: "2026-09-28",
     tag: "Lab",
     title: "Welcome to Zifeng (Andy) Li, who joined the lab as a research technician.",

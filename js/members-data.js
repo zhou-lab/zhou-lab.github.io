@@ -9,6 +9,8 @@ const IMG_PLACEHOLDER = "photo-not-available.jpg";
 const MEMBERS = [
   { name: "Wanding Zhou", role: "Principal Investigator", meta: "Assistant Professor, Pathology & Lab Medicine", photo: "Wanding_Zhou_SMALL_2.jpg", lead: true,
     bio: "Assistant Professor of Pathology & Laboratory Medicine at CHOP and Penn. PhD in Bioengineering (Rice University); postdoctoral training at MD Anderson and the Van Andel Institute. Builds computational methods for DNA methylation and epigenetics." },
+  { name: "Yao (Leo) Lei", role: "Postdoctoral Fellow", dates: "2026–", meta: "Previously The University of Hong Kong", photo: "member_YaoLei.jpg",
+    bio: "Postdoctoral fellow with a PhD and M.Phil. in Bioinformatics from The University of Hong Kong and a B.S. in Biotechnology from Nankai University. Doctoral work used genome-wide association and whole-genome sequencing of large Asian cohorts to map genetic risk for systemic lupus erythematosus; earlier work applied genome sequencing to the diagnosis of neuromuscular disorders." },
   { name: "Cameron Cloud", role: "Graduate Student", dates: "2023–", meta: "UPenn Bioengineering", photo: "member_Cameron.jpg",
     bio: "Bioengineering PhD student (matriculated 2024) who joined the lab in 2023. Works at the interface of computational and experimental DNA methylation analysis." },
   { name: "Hongxiang Fu", role: "Graduate Student", dates: "2023–", meta: "UPenn Bioengineering", photo: "member_Hongxiang.jpg",
