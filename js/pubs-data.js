@@ -6,7 +6,7 @@
    links: [{type, href}]  type ∈ code | server | doc | link
    Set prelab:true to drop an entry below the "Prior to Zhou lab" divider.
    ============================================================ */
-const PUB_PDF_BASE = "https://zwdzwd.s3.amazonaws.com/papers/";
+const PUB_PDF_BASE = "https://pub.zwdzwd.us/papers/";
 
 const PUBS = [
   /* ---- 2026 ---- */
